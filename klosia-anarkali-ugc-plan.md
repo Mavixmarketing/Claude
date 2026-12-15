@@ -44,3 +44,33 @@ Prompt:
 
 ## Caption draft
 "Festive season outfit idea: maroon printed anarkali with dupatta 🤎 Link in bio. #ad #affiliate (AI-generated video)"
+
+---
+
+# MAX-QUALITY PACK (use this for the best results)
+
+## Settings to pick yourself in Gemini (I can't change these for you)
+Menu names change often, so check what your Gemini shows. I'm not certain of the exact labels.
+- Choose the highest-quality video model your plan offers, not a "fast" one.
+- Aspect ratio: 9:16 (vertical).
+- Use image-to-video: upload the girl image as the first frame or reference, plus the product photo.
+- Audio/speech on, if your plan supports it.
+- One clip at a time. Watch it fully before the next. Re-do only bad clips (2-3 tries per clip is normal).
+
+## Paste this "consistency block" at the START of every clip prompt
+"CHARACTER: the same Indian woman from the reference image, early 20s, warm brown skin, long dark wavy hair, small stud earrings, natural makeup. OUTFIT: the exact maroon printed Anarkali kurta with matching dupatta from the product reference photo; same print, colour, neckline and sleeves in every shot. LOOK: filmed on a modern smartphone, natural window light from the left, slightly imperfect handheld framing, real skin texture, realistic fabric movement, no beauty filter, no studio lighting. FORMAT: vertical 9:16, 24 fps."
+
+## Paste this "avoid" line at the END of every clip prompt
+"Avoid: extra fingers, warped hands, changed dress print, different face between shots, text or logos or watermarks inside the video, plastic skin, over-smooth faces, floating or merging fabric, subtitles burned in."
+
+## Upgraded clip prompts (add after the consistency block)
+1. HOOK: "Close selfie framing. She looks at the screen with raised eyebrows and a surprised grin, says 'Wait, wait, wait... ye dress dekho zara!', then leans back and tilts the phone down to reveal the full outfit. Slight handheld shake, quick natural zoom-out, bedroom background."
+2. PRODUCT: "Macro handheld close-ups of the maroon printed fabric, slowly gliding along the print, then the dupatta border lifting in the light. Shallow depth of field, soft window glow, no face visible."
+3. TRY-ON: "Phone on a stand, full-length mirror shot. She does a slow spin so the anarkali flares, walks toward the camera, then settles the dupatta over her shoulder with a small proud smile."
+4. REACTION + CTA: "Selfie framing, warm light. She nods happily, says 'Flowy hai aur festive look milta hai. Link bio mein hai, check kar lo!', then points down to the bottom of the frame."
+
+## Finishing (do outside Gemini, in any video editor)
+- Stitch the 4 clips, trim the first/last half-second of each (AI clips often start/end oddly).
+- Add captions in Hinglish, the "AI-generated video" label and the #ad disclosure.
+- Add light background music at low volume. Check the music licence for the platform you post on.
+- Export 1080x1920.
